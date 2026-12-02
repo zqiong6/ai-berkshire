@@ -1,6 +1,18 @@
 {
-  "count": 0,
-  "published": 0,
+  "count": 1,
+  "published": 1,
   "drafts": 0,
-  "reports": []
+  "reports": [
+    {
+      "title": "电网设备与核电产业链投资研究",
+      "path": "reports/电网设备与核电-industry-20261202.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    }
+  ]
 }
