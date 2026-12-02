@@ -1,6 +1,18 @@
 {
-  "count": 0,
-  "published": 0,
+  "count": 1,
+  "published": 1,
   "drafts": 0,
-  "reports": []
+  "reports": [
+    {
+      "title": "美股制药/生物科技价值投资漏斗：老龄化 · 肥胖 · 肿瘤现金引擎",
+      "path": "reports/美股制药生物-老龄化漏斗-funnel-20261202.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    }
+  ]
 }
