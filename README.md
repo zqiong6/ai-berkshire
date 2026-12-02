@@ -16,7 +16,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 0 份报告（含底稿）· 0 家公司 · 0 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 —。
+> 📊 全部 1 份报告（含底稿）· 0 家公司 · 1 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-02。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -201,12 +201,13 @@ python3 tools/reports_index.py --check
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 0 份报告 · 0 家公司 · 0 个专题 · 更新至 —
+**📊 [全部研究索引 →](reports/README.md)** ｜ 1 份报告 · 0 家公司 · 1 个专题 · 更新至 2026-12-02
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
+| 2026-12-02 | [生物医药三市场可执行布局漏斗：老龄化需求 × AI 研发效率](reports/生物医药-三市场布局-funnel-20261202.md) | 综合与横评 |
 
 <!-- REPORTS-INDEX:END -->
 

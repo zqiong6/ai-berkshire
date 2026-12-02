@@ -1,6 +1,18 @@
 {
-  "count": 0,
-  "published": 0,
+  "count": 1,
+  "published": 1,
   "drafts": 0,
-  "reports": []
+  "reports": [
+    {
+      "title": "生物医药三市场可执行布局漏斗：老龄化需求 × AI 研发效率",
+      "path": "reports/生物医药-三市场布局-funnel-20261202.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    }
+  ]
 }
